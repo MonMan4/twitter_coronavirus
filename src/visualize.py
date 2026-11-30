@@ -16,10 +16,14 @@ args = parser.parse_args()
 with open(args.input_path) as f:
     counts = json.load(f)
 
-data = counts[args.key] if args.key in counts else {}
-
-if args.percent:
-    data = {k: v / counts['_all'][k] for k, v in data.items() if k in counts.get('_all', {})}
+# counts is {outer_key: {hashtag: count}}; we want, for the given hashtag,
+# each outer_key's count of that hashtag.
+data = {}
+for outer, inner in counts.items():
+    if outer == '_all':
+        continue
+    if isinstance(inner, dict) and args.key in inner:
+        data[outer] = inner[args.key]
 
 top10 = sorted(data.items(), key=lambda kv: kv[1], reverse=True)[:10]
 top10 = sorted(top10, key=lambda kv: kv[1])  # low -> high for plotting

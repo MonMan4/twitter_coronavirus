@@ -31,11 +31,11 @@ Full-year totals from the reduced data:
 
 ![coronavirus by language](img/coronavirus_lang.png)
 
-### `#삠우욠바이러스` (Korean) by country
+### `#코로나바이러스` (Korean) by country
 
 ![Korean hashtag by country](img/korean_country.png)
 
-### `#삠울울벤로무스` (Korean) by language
+### `#코로나바이러스` (Korean) by language
 
 ![Korean hashtag by language](img/korean_lang.png)
 
