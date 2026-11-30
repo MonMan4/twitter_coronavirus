@@ -51,7 +51,7 @@ The time series shows the expected pandemic arc: near-zero in January, sharp gro
 
 - **Scale**: 366 days × ~200 MB compressed = 1.1 billion tweets processed
 - **Parallelism**: 20 concurrent `python3` mappers, `nohup`'d to survive SSH disconnects
-- **Robustness**: malformed JSON lines are skipped; missing `lang`/`place`/`country_code` keys handled via `.get()` chains
+- **Robustness**: malformed JSON lines are skipped; missing `lang`/`place`/`country_code` keys handled via `.get()` chains
 - **Multilingual**: CJK fonts (WenQuanYi Zen Hei) configured in matplotlib for correct rendering of Japanese/Korean/Chinese hashtags
 
 ## Stack
